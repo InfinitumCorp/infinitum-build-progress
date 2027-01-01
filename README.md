@@ -4,7 +4,7 @@ Automated hourly snapshots of Infinitum Corporation product build and developmen
 
 ## Purpose
 
-This repository maintains a living record of the current development status across **all Infinitum products** (SCALVS.ai, :\ARCHITECT\, ODIN°, [HRVST], FabriC++, ei·det·ic, Cumulus, Firmament, VEIL, military editions, etc.).
+This repository maintains a living record of the current development status across **all Infinitum products** (SCALVS.ai, /CNDCTR/, ODIN°, [HRVST], FabriC++, ei·det·ic, Cumulus, Firmament, VEIL, military editions, etc.).
 
 - `PROGRESS.md` — current snapshot (updated hourly)
 - `.github/workflows/hourly-progress.yml` — scheduled workflow that regenerates the snapshot
