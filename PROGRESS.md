@@ -9,7 +9,7 @@
 - [aether](https://github.com/InfinitumCorp/aether): updated 2026-12-21T14:16:13Z, open issues: 2, language: Rust
 - [aleph-pr](https://github.com/InfinitumCorp/aleph-pr): updated 2026-11-11T08:59:56Z, open issues: 0, language: HTML
 - [aleph-pr-ru](https://github.com/InfinitumCorp/aleph-pr-ru): updated 2026-11-28T15:00:29Z, open issues: 0, language: Shell
-- [architect](https://github.com/InfinitumCorp/architect): updated 2026-11-12T15:39:00Z, open issues: 5, language: TypeScript
+- [conductor](https://github.com/InfinitumCorp/conductor): updated 2026-11-12T15:39:00Z, open issues: 5, language: TypeScript
 - [box-data-archive](https://github.com/InfinitumCorp/box-data-archive): updated 2026-11-11T11:19:31Z, open issues: 0, language: n/a
 - [capital-chronicles](https://github.com/InfinitumCorp/capital-chronicles): updated 2026-11-12T15:25:25Z, open issues: 0, language: JavaScript
 - [capital-chronicles-ru](https://github.com/InfinitumCorp/capital-chronicles-ru): updated 2026-11-28T15:00:39Z, open issues: 0, language: Shell
